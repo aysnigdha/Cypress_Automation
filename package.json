@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test":  "cypress run",
+    "test": "cypress run",
     "cypress:open": "npx cypress open",
     "cy:run": "npx cypress run --env baseUrl= https://www.saucedemo.com/ -- headed --spec"
   },
@@ -12,6 +12,6 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "cypress": "^14.3.3"
+    "cypress": "^14.5.4"
   }
 }
